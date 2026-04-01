@@ -1,0 +1,25 @@
+# Virtual Environments
+venv_stable/
+.venv/
+env/
+venv/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Large Model Weights and Data
+data/dataset/
+data/processed/
+weights/*.pth
+runs/
+.ipynb_checkpoints/
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
